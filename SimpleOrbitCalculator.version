@@ -1,10 +1,10 @@
 {
   "NAME": "SimpleOrbitCalculator",
   "URL": "http://ksp.spacetux.net/avc/SimpleOrbitCalculator",
-  "DOWNLOAD": "https://github.com/linuxgurugamer/SimpleOrbitCalculator/releases",
+  "DOWNLOAD": "https://github.com/linuxgurugamer/ksp-SimpleOrbitCalculator/releases",
   "GITHUB": {
     "USERNAME": "linuxgurugamer",
-    "REPOSITORY": "SimpleOrbitCalculator",
+    "REPOSITORY": "ksp-SimpleOrbitCalculator",
     "ALLOW_PRE_RELEASE": false
   },
   "VERSION": {
